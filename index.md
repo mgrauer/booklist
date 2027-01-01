@@ -39,7 +39,7 @@ In politics, being deceived is no excuse.
 * The Nvidia Way: Jensen Huang and the Making of a Tech Giant, by Tae Kim, 2024; 272p `3.5`
 * The Shortest History of Italy, by Ross King, 2024; `4.5`
 * The Swerve: How the World Became Modern, by Stephen Greenblatt, 2011; Audiobook `4.5`
-* City of Fortune: How Venice Won and Lost a Naval Empire, by Roger Crowley, 2011; 432p `4`
+* City of Fortune: How Venice Won and Lost a Naval Empire, by Roger Crowley, 2011; Audiobook `4`
 
 ## WIP (12)
 
