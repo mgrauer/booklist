@@ -1,6 +1,6 @@
-# 2026 (25)
+# 2026 (29)
 
-## fiction (15)
+## fiction (18)
 
 * Cloud Cuckoo Land, by Anthony Doerr, 2021; 640p `5`
 * Intermezzo, by Sally Rooney, 2024; 448p `4.5`
@@ -17,8 +17,11 @@
 * Elizabeth, by Ken Greenhall (as Jessica Hamilton), 1976; `4`
 * Ethan Frome, by Edith Wharton, 1911; `4.5`
 * Taiwan Travelogue, by Yang Shuang-zi, translated by Lin King, 2024; 320p `4.5`
+* Dead Man's Walk, by Larry McMurtry, 1995; 477p `5`
+* Horseman, Pass By, by Larry McMurtry, 1961; 179p `4`
+* French Exit, by Patrick deWitt, 2018; 248p `4`
 
-## non-fiction (10)
+## non-fiction (11)
 
 * The Wide Wide Sea: Imperial Ambition, First Contact and the Fateful Final Voyage of Captain James Cook, by Hampton Sides, 2024; 432p `5`
 * A World Appears: A Journey Into Consciousness, by Michael Pollan, 2026; Audiobook `5`
@@ -35,7 +38,8 @@ In politics, being deceived is no excuse.
 
 * The Nvidia Way: Jensen Huang and the Making of a Tech Giant, by Tae Kim, 2024; 272p `3.5`
 * The Shortest History of Italy, by Ross King, 2024; `4.5`
-* The Swerve: How the World Became Modern, by Stephen Greenblatt, 2011; Audiobook `5`
+* The Swerve: How the World Became Modern, by Stephen Greenblatt, 2011; Audiobook `4.5`
+* City of Fortune: How Venice Won and Lost a Naval Empire, by Roger Crowley, 2011; 432p `4`
 
 ## WIP (12)
 
